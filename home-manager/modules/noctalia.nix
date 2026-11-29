@@ -6,6 +6,9 @@
     package = null;
 
     settings = {
+      osd = {
+        enabled = false;
+      };
       shell = {
         lang = "en";
 
