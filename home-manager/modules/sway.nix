@@ -12,6 +12,11 @@
     playerctl
   ];
 
+  # Some games liek Jedi: Survivor freez on page flip without this.
+  xdg.configFile."uwsm/env-sway".text = ''
+    export WLR_SCENE_DISABLE_DIRECT_SCANOUT=1
+  '';
+
   xdg.configFile."xdg-desktop-portal/sway-portals.conf".text = ''
     [preferred]
     default=wlr;gtk
