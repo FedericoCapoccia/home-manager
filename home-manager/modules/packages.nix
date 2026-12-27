@@ -8,7 +8,7 @@
   home.packages = with pkgs; [
     lua-language-server
     stylua
-    nixd
+    (nixd.override { llvmPackages = llvmPackages_21; }) # TODO: remove
     nixfmt
 
     bun
